@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\viewtasks.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:viewtasks.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\model\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:model\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\model\\jhhhk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:model\\jhhhk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\data\\empcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:data\\empcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\usermanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:usermanagement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\viewtasks.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:viewtasks.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|c:\\users\\sd\\desktop\\taskmanagment\\manac#\\usermanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1580F01D-B4E5-4DF2-A571-71CFD146D3D7}|TaskManagement.csproj|solutionrelative:usermanagement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T09:22:58.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:05:19.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EMPContext.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Data\\EMPContext.cs",
+              "RelativeDocumentMoniker": "Data\\EMPContext.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Data\\EMPContext.cs",
+              "RelativeToolTip": "Data\\EMPContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:06:02.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "jhhhk.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\jhhhk.cs",
+              "RelativeDocumentMoniker": "Model\\jhhhk.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\jhhhk.cs",
+              "RelativeToolTip": "Model\\jhhhk.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAkwFsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:12:05.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tasks.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\Tasks.cs",
+              "RelativeDocumentMoniker": "Model\\Tasks.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\Tasks.cs",
+              "RelativeToolTip": "Model\\Tasks.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:47:09.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\Users.cs",
+              "RelativeDocumentMoniker": "Model\\Users.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\Model\\Users.cs",
+              "RelativeToolTip": "Model\\Users.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:47:08.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewTasks.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\ViewTasks.xaml",
+              "RelativeDocumentMoniker": "ViewTasks.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\ViewTasks.xaml",
+              "RelativeToolTip": "ViewTasks.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T15:06:39.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserManagement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\UserManagement.xaml.cs",
+              "RelativeDocumentMoniker": "UserManagement.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\UserManagement.xaml.cs",
+              "RelativeToolTip": "UserManagement.xaml.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAAwMAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:06:39.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserManagement.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\UserManagement.xaml",
+              "RelativeDocumentMoniker": "UserManagement.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\UserManagement.xaml",
+              "RelativeToolTip": "UserManagement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T15:06:34.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewTasks.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\ViewTasks.xaml.cs",
+              "RelativeDocumentMoniker": "ViewTasks.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\taskmanagment\\ManaC#\\ViewTasks.xaml.cs",
+              "RelativeToolTip": "ViewTasks.xaml.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAArwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:06:40.092Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

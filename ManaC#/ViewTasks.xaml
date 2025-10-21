@@ -1,0 +1,82 @@
+﻿<Window x:Class="TaskManagement.ViewTasks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TaskManagement"
+        mc:Ignorable="d"
+        Title="ViewTasks" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="60"/>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="120"/>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="100"/>
+                </Grid.RowDefinitions>
+        <Border Grid.ColumnSpan="2" Width="790" Height="460" BorderBrush="Black" BorderThickness="3" CornerRadius="5" Margin="5,0,5,-20" Grid.RowSpan="7"></Border>
+        <Label Content="View Tasks" Grid.Row="0" Grid.ColumnSpan="2" FontFamily="Comic Sans MS" FontSize="16" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Border Grid.ColumnSpan="2" Width="790" Height="460" BorderBrush="Black" BorderThickness="3" Margin="5,0,5,-20" Grid.RowSpan="7" Grid.Row="1"></Border>
+
+        <Label x:Name="EmployeeName" Content="[Employee Name]" Grid.Row="1" Grid.ColumnSpan="2" FontFamily="Comic Sans MS" FontSize="22" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></Label>
+        <Label Content="Pending / In Progress" Grid.Row="2" Grid.ColumnSpan="2"
+               FontFamily="Comic Sans MS" FontSize="14" FontWeight="Bold"
+               Background="LightGray" Padding="10,5"
+               HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0" Width="200"/>
+
+                <DataGrid x:Name="dgTasks" Grid.Row="3" Grid.ColumnSpan="2" Margin="20,5,20,5" AutoGenerateColumns="False" BorderBrush="Black" BorderThickness="1"  FontFamily="Comic Sans MS" FontSize="12" HeadersVisibility="Column" CanUserAddRows="False">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Task ID" Binding="{Binding TaskID}" Width="70"/>
+                        <DataGridTextColumn Header="Title" Binding="{Binding Title}" Width="120"/>
+                        <DataGridTextColumn Header="Description" Binding="{Binding TDescription}" Width="200"/>
+                        <DataGridTextColumn Header="Status" Binding="{Binding TStatus}" Width="100"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <StackPanel Grid.Row="4" Grid.Column="0" Orientation="Horizontal" 
+                    HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0">
+                    <Label Content="Task:" FontFamily="Comic Sans MS" FontSize="14" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <TextBox x:Name="TaskId" Width="60" Height="25" BorderBrush="Black" BorderThickness="1" 
+                     FontFamily="Comic Sans MS" TextAlignment="Center" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="4" Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0">
+                    <Label Content="Status:" FontFamily="Comic Sans MS" FontSize="14" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <ComboBox x:Name="combStatus" Width="120" Height="25" BorderBrush="Black" BorderThickness="1" FontFamily="Comic Sans MS" VerticalAlignment="Center">
+                        <ComboBoxItem Content="Pending"/>
+                        <ComboBoxItem Content="In Progress"/>
+                        <ComboBoxItem Content="Completed"/>
+                    </ComboBox>
+                </StackPanel>
+
+                <Button x:Name="Save" Content="Save" Grid.Row="4" Grid.Column="1" 
+                Width="80" Height="30" FontFamily="Comic Sans MS" FontSize="12" FontWeight="Bold"
+                 BorderThickness="0"
+                HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,20,0"
+                Click="Button_Click"/>
+
+                <Label Content="Completed Tasks" Grid.Row="5" Grid.ColumnSpan="2"
+               FontFamily="Comic Sans MS" FontSize="14" FontWeight="Bold"
+               Background="LightGray" Padding="10,5"
+               HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0" Width="200"/>
+
+        <DataGrid x:Name="dgCompletedTasks" Grid.Row="6" Grid.ColumnSpan="2" 
+                  Margin="20,5,20,5" AutoGenerateColumns="False"
+                  BorderBrush="Black" BorderThickness="1"
+                  FontFamily="Comic Sans MS" FontSize="12"
+                  HeadersVisibility="Column" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Task ID" Binding="{Binding TaskID}" Width="70"/>
+                <DataGridTextColumn Header="Title" Binding="{Binding Title}" Width="120"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding TDescription}" Width="200"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding TStatus}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
